@@ -1,0 +1,12 @@
+# Ignore compiled binaries
+*.exe
+*.o
+*.obj
+
+# Ignore build directories
+build/
+bin/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
